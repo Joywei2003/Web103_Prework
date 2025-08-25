@@ -1,0 +1,70 @@
+/* ---- All Pages---*/
+.title{
+    padding-bottom: 20px;
+}
+/* ---- All forms---*/
+.form-text-input {
+    margin: 5px 10px;
+    margin-bottom: 15px;
+    background-color: rgb(200, 200, 200);
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+.form-label {
+    font-size: 1.5em;
+}
+.submit-button {
+ background-color: rgb(123, 180, 142);
+}
+.submit-button:active {
+    background-color: rgb(240, 255, 247);
+    color: rgb(123, 180, 142);
+}
+/* ---- Add creator---*/
+.add-form {
+    margin: 10px 10px;
+    background-color: gray;
+    padding: 40px 100px;
+    border-radius: 50px;
+}
+
+/* ---- Edit creator---*/
+.delete-button{
+    background-color: rgb(180, 123, 123);
+}
+.delete-button:active{
+    background-color: rgb(255, 240, 240);    
+    color: rgb(180, 123, 123);
+}
+
+/* ---- Show creator---*/
+.ShowCreators{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+}
+
+.message{
+    font-size: 3em;
+}
+/* ---- View creator---*/
+.ViewCreator{
+    margin: 20px 10px;
+    background-color: rgb(200, 200, 200);
+    border-radius: 10px;
+    padding: 20px 10px;
+    color: black;
+}
+.description{
+    font-size: 1.5em;
+}
+.vist-button{
+    background-color: rgb(133, 163, 190);
+    color: black;
+    border: 2px soild black;
+}
+.edit-button{
+    background-color: gray;
+    color: rgb(255, 255, 255);
+    border: 2px soild gray;
+}

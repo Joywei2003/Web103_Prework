@@ -1,0 +1,27 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0px 2rem 2rem 2rem;
+  text-align: center;
+}
+nav {
+  background-color:  rgb(133, 163, 190);
+  font-size: 2em;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 30px;
+  margin: 0px 10px 10px 10px;
+  padding: 30px 10px 20px 10px;
+}
+.nav-link {
+  color: gray;
+}
+.nav-link:hover {
+  color: black;
+}
+.left {
+  text-align: right;
+}
+.right {
+  text-align: left;
+}
