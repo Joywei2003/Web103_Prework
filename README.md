@@ -26,7 +26,7 @@ The following **optional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-👉🏿<img src='https://i.imgur.com/qzb2cfX.gif' title='Video Walkthrough' w/>
+<img src='[https://i.imgur.com/qzb2cfX.gif](https://github.com/Joywei2003/Web103_Prework/blob/main/Walkthrough/walkthrough.gif)' title='Video Walkthrough' w/>
 
 
 ## License
